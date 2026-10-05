@@ -264,6 +264,92 @@ Host key for 192.168.1.216 has changed and you have requested strict checking.
 Host key verification failed.
 ```
 
+
+#### Create new user
+* Status: Success! :)
+
+List existing users
+* Just in case the user name is already in use
+* This user has forgotten if 'citizen-developer' had already been created for this instance or not
+```
+cat /etc/passwd
+```
+
+Create the user with root privalages
+```
+york-earwaker@raspberrypi:~ $ sudo adduser citizen-developer
+[sudo] password for york-earwaker: 
+New password: 
+Retype new password: 
+passwd: password updated successfully
+Changing the user information for citizen-developer
+Enter the new value, or press ENTER for the default
+	Full Name []: 
+	Room Number []: 
+	Work Phone []: 
+	Home Phone []: 
+	Other []: 
+Is the information correct? [Y/n] y
+york-earwaker@raspberrypi:~ $ sudo usermod -aG sudo citizen-developer
+york-earwaker@raspberrypi:~ $ su - citizen-developer
+Password: 
+citizen-developer@raspberrypi:~ $ sudo whoami
+[sudo] password for citizen-developer: 
+root
+citizen-developer@raspberrypi:~ $ 
+```
+
+Add user to SSH ~ .ssh/config file on the developer host machine
+* <todo: consider, document the entire ~ .ssh/config process  properly in the approriate repo here>
+* Shutdown gracefully and pull out mains plug from rpi-z
+```
+citizen-developer@raspberrypi:~ $ sudo shutdown -h now
+citizen-developer@raspberrypi:~ $ client_loop: send disconnect: Broken pipe
+```
+
+* try and logon with rpi-z mains uconnected,
+* this was a mistake but an interesting one nonetheless 
+```
+york-earwaker@york-earwaker-XPS-15-9560:~$ ssh pi-trixie-pms
+ssh: connect to host 192.168.1.216 port 22: No route to host
+```
+
+* add citizen-developer to ~ .ssh/config file as attribute User
+* save
+```
+# ###
+# AGW project PMS trixie lite, particulate matter sensor
+# Test env
+Host pi-trixie-pms # user login convenience
+HostName 192.168.1.216 # ip address
+UserKnownHostsFile ~/.ssh/known_hosts_trixie_pms # file into which ssh key is s>
+HostKeyAlias pi-trixie-pms-key # database lookup in file above
+User citizen-developer # uncomment after this user is created
+# User york-earwaker # system root, should be disabled in future on rpi host
+```
+
+* login to rpi-z os trixie with new user as default user as per ssh config entry
+```
+york-earwaker@york-earwaker-XPS-15-9560:~$ ssh pi-trixie-pms
+citizen-developer@pi-trixie-pms-key's password: 
+Linux raspberrypi 6.18.34+rpt-rpi-v8 #1 SMP PREEMPT Debian 1:6.18.34-1+rpt1 (2026-06-09) aarch64
+
+The programs included with the Debian GNU/Linux system are free software;
+the exact distribution terms for each program are described in the
+individual files in /usr/share/doc/*/copyright.
+
+Debian GNU/Linux comes with ABSOLUTELY NO WARRANTY, to the extent
+permitted by applicable law.
+citizen-developer@raspberrypi:~ $ 
+```
+
+
+Disable the original root user created in the install process
+* disable original root user
+```
+TBD
+```
+
 ### Ubuntu Server 24 install 
 Status: Success! :)
 * Rationale for this is to have second OS for AGW project to acomplish dual compliation on for RPi OS and one for Ubuntu Server 24 OS
@@ -477,6 +563,7 @@ citizen-developer@ubuntu:~$
 
 ### Disable login as system root
 * <todo: consider, disable system root login>
+
 
 Enable SSH for the  new user `citizen-developer`
 * <todo: consider, enable ssh for citizen-develoer user >
