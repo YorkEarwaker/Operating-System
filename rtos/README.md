@@ -30,6 +30,15 @@ DONE
 * QNX
 * a n other tbd ...
 
+Low Power WANs, IoT, wireless sensor networks WSNs, 
+* eCOS
+* uC/OS
+* TinyOS, event driven programming, 
+* LiteOS, wireless sensor networks, C, unix like abstraction
+* Contiki, 6LoWPAN, Protothreads, C cutdown?
+* RIOT, Contiki like
+* PreonVM, 6LoWPAN, Contiki based on, Java
+
 ## References
 
 Terms
