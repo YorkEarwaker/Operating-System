@@ -63,7 +63,7 @@ Process overview - high level
 * Install OS, assuming no bespoke drive configuration the default install option
 * Reinstall tools on an as needed basis
 
-The following structions are a general guide and notes to self for further refinement. work in process.
+The following structions are a general guide and notes to self and action step plan. First cut require further refinement. Work in process.
 
 Download ISO file
 * Ubuntu Desktop download [WS](https://ubuntu.com/download/desktop), Ubuntu
