@@ -36,9 +36,10 @@ The version 2.0.10 deb instance name in the RPi repo. The local host is an Intel
 
 Get the image from the command line
 * <todo: consider, a curl terminal cli command to retrieve the .deb from the rpi repo>
-````
+```
 wget https://github.com/raspberrypi/rpi-imager/releases/download/v2.0.10/rpi-imager_2.0.10_amd64.deb
 ```
+
 Install the downloaded image, using dot slash indicates to apt to install from the local directory
 ```
 sudo apt install ./rpi-imager_2.0.10_amd64.deb
