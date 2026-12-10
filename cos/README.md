@@ -20,6 +20,7 @@ Comments
 TODO 
 * <todo: consider, outline dev computer OS renewal process>
 * <todo: consider, outline server compute OS renewal process>
+* <todo: consider, amend process action steps durring after install, takes notes as appropriate to document process >
 
 DONE
 * <done: consider, intent to commit>
@@ -62,6 +63,8 @@ Process overview - high level
 * Install OS, assuming no bespoke drive configuration the default install option
 * Reinstall tools on an as needed basis
 
+The following structions are a general guide and notes to self for further refinement. work in process.
+
 Download ISO file
 * Ubuntu Desktop download [WS](https://ubuntu.com/download/desktop), Ubuntu
 * `ubuntu-26.04.1-desktop-amd64.iso` the downloaded iso file name, saved to disk
@@ -71,6 +74,32 @@ Flash to USB drive
 * Insert the USB stick drive, all content well be overwritten when drive is flashed, so copy/backup items you want to retain before flashing USB stick drive
 * Open the Raspberry Pi Imager app
 * ...
+
+Replace ssd device
+* Acquire the datasheet('s) necessary to repair maintain computer. An internet search will usually provide them. And the datasheets should have been consulted for specification of ssd device. e.g. Laptop spec: M.2 2280 PCIe 3.0 NVMe SSD, product spec: 1TB WD Black SN7100 M.2 (2280) PCIe 4.0 (x4) NVMe SSD, 7250MB/s Read, 6900MB/s Write, 1000k/1400k IOPS PC/PS5 
+* Datasheets or Computer spec web pages with teardown instructions, do's dont's, tools required, safety precausions, ...
+* Shutdow computer and unplug from mains remove power brick plug from laptop
+* If the computer has a battery accessable from the outside remove it
+* Wear an anti static wrist band and earth it appropriatly
+* Open computer use appropriate screwdriver sets, 
+* If the computer has a battery only accessable from the inside unplug it and revmove it
+* Remove the ssd card from the m2 slot, place in a safe place preferably an anti static bag
+* Apply thermal pad('s) to ssd device on an as needed basis, consult with manufacturere datasheets for computer and ssd device
+* Plug in new ssd device
+* Reinsert battery and plug back in, if internal battery
+* Close computer use appropriate screwdriver sets, 
+* Reinsert battery, if external battery
+* Plug in power brick to mains and power brick plug to computer
+* Note. while the computer is open you can take the opportunity to remove dust with compressed air
+
+Install OS
+* Plug in USB stick drive into computer
+* Turn on computer, pressing boot key repeatedly to open one time boot menu, about once every second or so, on the Dell laptop the key is F12
+* When the one time boot menu appears select the USB stick drive to boot from
+* Choose install and follow the instructions
+* The iso installer will fromat the ssd device by default, this overview assumes the computer has only one interanl ssd drive which is new and unformatted, so there is no risk of overwritting a disk with data on
+* Enter, country key board, time zone, user name, password, and other details as requested
+* There is now a brand new Ubuntu Desktop OS installed, this overview assume Gnome flavour desktop as default option
 
 #### Switch to virtual end user compute model
 Status: TBD
