@@ -10,7 +10,7 @@ See also
 Objectives
 * For use in installing Ubuntu 24 server to a microSD Card for testing on RPi Z 2 W, Ubuntu 24 releases, [WS](https://cdimage.ubuntu.com/ubuntu/releases/24.04.4/release/)
 * For use in intalling RPi OS images to microSD Cards for testing on RPi SBU family
-* For use in flashing USB stick drives with Ubuntu ISO images Ubuntu Desktop renewal.
+* For use in flashing USB stick drives with Ubuntu ISO images Ubuntu Desktop renewal, Ubuntu Desktop download [WS](https://ubuntu.com/download/desktop)
 * ...
 
 ## Status
