@@ -66,8 +66,31 @@ Process overview - high level
 The following structions are a general guide and notes to self and action step plan. First cut require further refinement. Work in process.
 
 Download ISO file
-* Ubuntu Desktop download [WS](https://ubuntu.com/download/desktop), Ubuntu
+* Ubuntu Desktop download [WS](https://ubuntu.com/download/desktop), Ubuntu, recomended choice
 * `ubuntu-26.04.1-desktop-amd64.iso` the downloaded iso file name, saved to disk
+* SHA256SUMS check sum from the rleases page, [WS](https://releases.ubuntu.com/26.04/SHA256SUMS), download to same directory as iso file
+* Images for Ubuntu Releases, [WS](https://releases.ubuntu.com/), all official available images of Ubuntu releases,
+Get the check sum file, check it
+```
+$ wget -O SHA256SUMS https://releases.ubuntu.com/26.04/SHA256SUMS
+
+$ sha256sum -c SHA256SUMS --ignore-missing
+ubuntu-26.04.1-desktop-amd64.iso: OK
+```
+Optionaly validate the check sum file gpg signature
+* failed for this user as they did not have the public key
+* and being a bit paranoid about these things didn't trust the AI suggested ways to get and apply the public key
+* <todo: consider, find official Ubuntu documentation about how to import Ubuntu gpg public keys for check sum purposes >
+```
+$ wget -O SHA256SUMS https://releases.ubuntu.com/26.04/SHA256SUMS
+
+$ wget -O SHA256SUMS.gpg https://releases.ubuntu.com/26.04/SHA256SUMS.gpg
+
+$ gpg --verify SHA256SUMS.gpg SHA256SUMS
+gpg: Signature made Thu 27 Aug 2026 11:43:09 PM BST
+gpg:                using RSA key 843938DF228D22F7B3742BC0D94AA3F0EFE21092
+gpg: Can't check signature: No public key
+```
 
 Flash to USB drive
 * Create a bootable USB stick, [WS](https://ubuntu.com/desktop/docs/en/latest/how-to/create-a-bootable-usb-stick/), Ubuntu, docs
