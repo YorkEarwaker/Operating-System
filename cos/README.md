@@ -78,8 +78,9 @@ Download ISO file
 * Images for Ubuntu Releases, [WS](https://releases.ubuntu.com/), all official available images of Ubuntu releases,
 
 Get the check sum file, check it
+* <todo: consider, add variable `export RELEASE=<elase-name` and `curl -O https://releases.ubuntu.com/$RELEASE/SHA256SUM` >
 ```
-$ wget -O SHA256SUMS https://releases.ubuntu.com/26.04/SHA256SUMS
+$ curl -O https://releases.ubuntu.com/26.04/SHA256SUMS
 
 $ sha256sum -c SHA256SUMS --ignore-missing
 ubuntu-26.04.1-desktop-amd64.iso: OK
@@ -90,9 +91,9 @@ Validate the check sum file gpg signature
 * and being a bit paranoid about these things didn't trust the AI suggested ways to get and apply the public key
 * <todo: consider, read security docs linked above and retry gpg signature check >
 ```
-$ wget -O SHA256SUMS https://releases.ubuntu.com/26.04/SHA256SUMS
+$ curl -O https://releases.ubuntu.com/26.04/SHA256SUMS
 
-$ wget -O SHA256SUMS.gpg https://releases.ubuntu.com/26.04/SHA256SUMS.gpg
+$ curl -O https://releases.ubuntu.com/26.04/SHA256SUMS.gpg
 
 $ gpg --verify SHA256SUMS.gpg SHA256SUMS
 gpg: Signature made Thu 27 Aug 2026 11:43:09 PM BST
