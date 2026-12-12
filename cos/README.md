@@ -30,7 +30,7 @@ DONE
 
 Security - safety first
 * Links to Ubuntu advice/instrutions to ensure iso file images have not been tampered with.
-* Ubuntu image integrity verification, [WS](Ubuntu image integrity verification), Ubuntu security documentation, 
+* Ubuntu image integrity verification, [WS](https://documentation.ubuntu.com/security/software-integrity/image-verification/), Ubuntu security documentation, 
 * How to verify your Ubuntu download, [WS](https://ubuntu.com/tutorials/how-to-verify-ubuntu#1-overview), Ubuntu tutorial
 
 ### OS renewal dev computer
@@ -85,7 +85,7 @@ $ sha256sum -c SHA256SUMS --ignore-missing
 ubuntu-26.04.1-desktop-amd64.iso: OK
 ```
 
-Optionaly validate the check sum file gpg signature
+Validate the check sum file gpg signature
 * failed for this user as they did not have the public key
 * and being a bit paranoid about these things didn't trust the AI suggested ways to get and apply the public key
 * <todo: consider, read security docs linked above and retry gpg signature check >
