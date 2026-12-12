@@ -79,6 +79,7 @@ Download ISO file
 
 Get the check sum file, check it
 * <todo: consider, add variable `export RELEASE=<elase-name` and `curl -O https://releases.ubuntu.com/$RELEASE/SHA256SUM` >
+* <todo: consider, why three urls pointing to seemingly the same resources `https://releases.ubuntu.com/resolute/` and `https://releases.ubuntu.com/26.04.1/` and `https://releases.ubuntu.com/26.04/`>
 ```
 $ curl -O https://releases.ubuntu.com/26.04/SHA256SUMS
 
