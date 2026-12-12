@@ -70,10 +70,18 @@ Download ISO file
 * `ubuntu-26.04.1-desktop-amd64.iso` the downloaded iso file name, saved to disk
 
 Flash to USB drive
-* In this example the Raspberry Pi Imager disk imager application is used
+* Create a bootable USB stick, [WS](https://ubuntu.com/desktop/docs/en/latest/how-to/create-a-bootable-usb-stick/), Ubuntu, docs
+* Several options are available for Windows, MacOS, Linux
+* In this example the Startup Disk Creator was used on Ubuntu Desktop
+```
+$ sudo apt install usb-creator-gtk
+$ whereis usb-creator-gtk
+usb-creator-gtk: /usr/bin/usb-creator-gtk /usr/share/man/man8/usb-creator-gtk.8.gz
+$ usb-creator-gtk --version
+0.3.16
+```
 * Insert the USB stick drive, all content well be overwritten when drive is flashed, so copy/backup items you want to retain before flashing USB stick drive
-* Open the Raspberry Pi Imager app
-* ...
+* Follow the instructions in link above, Using Startup Disk Creator
 
 Replace ssd device
 * Acquire the datasheet('s) necessary to repair maintain computer. An internet search will usually provide them. And the datasheets should have been consulted for specification of ssd device. e.g. Laptop spec: M.2 2280 PCIe 3.0 NVMe SSD, product spec: 1TB WD Black SN7100 M.2 (2280) PCIe 4.0 (x4) NVMe SSD, 7250MB/s Read, 6900MB/s Write, 1000k/1400k IOPS PC/PS5 
