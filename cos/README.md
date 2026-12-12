@@ -24,13 +24,19 @@ TODO
 
 DONE
 * <done: consider, intent to commit>
+* <done: consider, find official Ubuntu documentation about how to import Ubuntu gpg public keys for check sum purposes, see Security - safety first, >
 
 ## Output
+
+Security - safety first
+* Links to Ubuntu advice/instrutions to ensure iso file images have not been tampered with.
+* Ubuntu image integrity verification, [WS](Ubuntu image integrity verification), Ubuntu security documentation, 
+* How to verify your Ubuntu download, [WS](https://ubuntu.com/tutorials/how-to-verify-ubuntu#1-overview), Ubuntu tutorial
 
 ### OS renewal dev computer
 Status: TBD
 * This process will change as project matures.
-* There might more than one process depending on dev compute use case.
+* There might be more than one process depending on dev compute use case.
 * Ubuntu Desktop documentation, [WS](https://ubuntu.com/desktop/docs/en/latest/), Ubuntu
 * Install Ubuntu Desktop, [WS](https://ubuntu.com/desktop/docs/en/latest/tutorial/install-ubuntu-desktop/), Ubuntu, 
 
@@ -82,7 +88,7 @@ ubuntu-26.04.1-desktop-amd64.iso: OK
 Optionaly validate the check sum file gpg signature
 * failed for this user as they did not have the public key
 * and being a bit paranoid about these things didn't trust the AI suggested ways to get and apply the public key
-* <todo: consider, find official Ubuntu documentation about how to import Ubuntu gpg public keys for check sum purposes >
+* <todo: consider, read security docs linked above and retry gpg signature check >
 ```
 $ wget -O SHA256SUMS https://releases.ubuntu.com/26.04/SHA256SUMS
 
